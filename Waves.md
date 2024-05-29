@@ -1,4 +1,4 @@
 A **wave** is an object that represents a wave within a raid. The parameters are as follows;
-| Key      | Value      | Optional      |
+| Key      | Value      | Default Value      |
 | ------------- | ------------- | ------------- |
-| Raiders | A list of [raiders](https://github.com/trashoflevillage/configurable-raids/wiki/Raiders) | False |
+| Raiders | A list of [raiders](https://github.com/trashoflevillage/configurable-raids/wiki/Raiders) | None - Required |
