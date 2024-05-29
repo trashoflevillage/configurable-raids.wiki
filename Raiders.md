@@ -1,1 +1,1 @@
-A **raider** is an object that represents an individual raider. Below are the parameters;
+A **raider** is an object that represents an individual raider. The parameters are as follows;
