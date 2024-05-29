@@ -1,3 +1,3 @@
-Create your own raids through a simple JSON file! This file is located in .minecraft/config/configurable_raids.json. On top of being able to make your own raids, you can even give each level of bad omen completely different raids!
+Modifying raids has never been easier! To start, you want to find the configuration file located at ``.minecraft/config/configurable_raids.json``.
 
-**Note: This mod (currently) gets rid of each difficulty having different waves. Apart from that, vanilla raids are untouched.**
+This JSON file is made up of several objects; **raids**, **waves**, and **raiders**. Each has an individual page explaining the parameters for each.
